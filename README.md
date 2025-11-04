@@ -9,6 +9,11 @@ A simple, modern, and responsive password generator built with React and Tailwin
 * **Instant Copy:** A "Copy" button provides instant clipboard functionality and visual feedback.
 * **Reactive UI:** Password updates instantly as options change.
 
+## Design
+
+<img width="1527" height="914" alt="Screenshot 2025-11-04 172836" src="https://github.com/user-attachments/assets/4efb2d17-638f-44b6-a1fe-b7d7bd06ecc7" />
+
+
 ##  Getting Started
 
 ### Prerequisites
